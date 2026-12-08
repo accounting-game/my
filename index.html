@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بازی فرمول‌یار – لیست حقوق و دستمزد</title>
+<meta name="claude:search" content="بازی آموزشی فارسی برای یادگیری فرمول‌های لیست حقوق و دستمزد در حسابداری. سناریوی کوتاه می‌آید و باید فرمول درست را انتخاب کرد. رنگ‌های پاستلی شاد و یک شخصیت استیکری بامزه دارد؛ شبیه کوییز و فلش‌کارت.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg1:#ffe3ef;--bg2:#e4f6ff;--card:#ffffffcc;--ink:#3b3350;--soft:#7a7092;--pink:#ffc9de;--mint:#c9f2e3;--lav:#e1d6ff;--peach:#ffe0c2;--lemon:#fff3b8;--ok:#b8ecd2;--bad:#ffc4cc;--line:#2b2b2b}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a2038;--bg2:#1b2a38;--card:#35304acc;--ink:#f4eefc;--soft:#b9b0d0;--pink:#6b3f57;--mint:#2f5a50;--lav:#4a4278;--peach:#6b5238;--lemon:#6a6035;--ok:#2f6a50;--bad:#74404a;--line:#f4eefc}}
+:root[data-theme="dark"]{--bg1:#2a2038;--bg2:#1b2a38;--card:#35304acc;--ink:#f4eefc;--soft:#b9b0d0;--pink:#6b3f57;--mint:#2f5a50;--lav:#4a4278;--peach:#6b5238;--lemon:#6a6035;--ok:#2f6a50;--bad:#74404a;--line:#f4eefc}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2));background-attachment:fixed}
+.wrap{max-width:560px;margin:0 auto;padding:14px 14px 40px}
+.top{display:flex;justify-content:space-between;gap:8px;margin-bottom:10px}
+.chip{background:var(--lemon);border-radius:99px;padding:6px 14px;font-weight:800;font-size:14px}
+.chip.s{background:var(--mint)}.chip.q{background:var(--lav)}
+.bar{height:10px;background:var(--card);border-radius:9px;overflow:hidden;margin-bottom:12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--lav));transition:width .4s;border-radius:9px}
+.hero{display:flex;align-items:flex-end;gap:8px}
+.mascot{width:120px;flex:none;animation:bob 2.4s ease-in-out infinite}
+.mascot.hop{animation:hop .6s}
+.mascot{transition:transform .4s}
+.hero{position:relative}
+.cheer{position:absolute;right:4px;top:-34px;background:var(--lemon);border-radius:99px;padding:6px 16px;font-weight:800;font-size:16px;opacity:0;transform:scale(.4) translateY(10px);transition:all .25s;z-index:5;white-space:nowrap;box-shadow:0 4px 12px #0001}
+.cheer.on{opacity:1;transform:scale(1)}
+.spark{display:flex;align-items:flex-end;gap:6px;height:84px;padding-top:20px;margin:8px 0}.spark i{flex:1;max-width:36px;background:linear-gradient(var(--pink),var(--lav));border-radius:8px 8px 3px 3px;position:relative}.spark i b{position:absolute;top:-17px;width:100%;text-align:center;font-size:10px;font-style:normal}
+details.st{background:var(--card);border-radius:16px;padding:10px 12px;margin-bottom:8px;font-size:14px}details.st summary{cursor:pointer;font-weight:600;line-height:1.9}
+textarea.imp{width:100%;min-height:80px;font:inherit;font-size:13px;border-radius:12px;border:2px solid var(--lav);padding:8px;background:var(--card);color:var(--ink);direction:ltr}
+.credit{margin-top:18px;text-align:center;font-size:13px;color:var(--soft);line-height:2;background:var(--card);border-radius:16px;padding:8px}
+.mascot.sit{animation:none;transform:scale(1.04,.76);transform-origin:50% 100%}
+.mascot.party{animation:party .6s 3}
+@keyframes party{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-28px) rotate(-7deg)}75%{transform:translateY(-28px) rotate(7deg)}}
+#up{opacity:0;transform-box:fill-box;transform-origin:center}
+#up.on{opacity:1;animation:pop .5s}
+@keyframes pop{0%{transform:scale(.3)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
+.num{width:100%;font:inherit;font-size:20px;text-align:center;padding:12px;border-radius:16px;border:2px solid var(--lav);background:var(--card);color:var(--ink)}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes hop{30%{transform:translateY(-22px) rotate(-4deg)}60%{transform:translateY(0)}80%{transform:translateY(-8px)}}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.bubble{background:var(--card);border-radius:20px 20px 4px 20px;padding:12px 14px;font-size:14px;line-height:1.8;flex:1;margin-bottom:34px;position:relative}
+.card{background:var(--card);border-radius:24px;padding:16px;margin-top:6px;backdrop-filter:blur(6px)}
+.sc{font-size:17px;font-weight:600;line-height:1.9;background:var(--peach);border-radius:18px;padding:12px 14px;margin:0 0 12px}
+.opt{display:block;width:100%;text-align:right;font:inherit;font-size:15px;color:var(--ink);border:2px solid transparent;border-radius:16px;padding:12px 14px;margin-bottom:9px;cursor:pointer;line-height:1.8;transition:transform .12s}
+.opt:nth-child(4n+1){background:var(--pink)}.opt:nth-child(4n+2){background:var(--mint)}.opt:nth-child(4n+3){background:var(--lav)}.opt:nth-child(4n){background:var(--lemon)}
+.opt:active{transform:scale(.97)}
+.opt.right{background:var(--ok);border-color:#3fb37f}.opt.wrong{background:var(--bad);border-color:#e0657a}
+.opt[disabled]{cursor:default}
+.exp{margin-top:6px;padding:10px 12px;border-radius:16px;background:var(--lav);font-size:14px;line-height:1.9}
+.btn{font:inherit;font-weight:800;font-size:16px;color:var(--ink);background:var(--pink);border:0;border-radius:99px;padding:12px 26px;cursor:pointer;margin-top:12px}
+.btn.alt{background:var(--mint)}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.tip{display:none;margin-bottom:10px;font-size:13.5px;line-height:2;background:var(--mint);border-radius:16px;padding:10px 12px}
+.tip.on{display:block}
+h1{font-size:24px;margin:6px 0;text-align:center}
+.center{text-align:center}
+.big{font-size:44px;font-weight:800}
+.fam{display:flex;gap:6px;justify-content:center;margin:10px 0;flex-wrap:wrap}
+.fam span{padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><div class="chip q" id="q">۱ از ۱۲</div><div class="chip s" id="sc">⭐ ۰</div><div class="chip" id="st">🔥 ۰</div><div class="chip" style="cursor:pointer" onclick="muted=!muted;this.textContent=muted?'🔇':'🔊'">🔊</div></div>
+<div class="bar"><i id="pb"></i></div>
+
+<div class="hero"><div class="cheer" id="cheer"></div>
+<svg class="mascot" id="m" viewBox="0 0 160 190" aria-label="شخصیت بازی">
+<path d="M34 190 C34 120 24 60 78 38 C118 22 150 40 146 80 C144 96 132 100 122 102 C128 130 132 160 134 190" fill="#fff" stroke="var(--line)" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="62" cy="76" rx="8" ry="9" fill="#ffb3c7" opacity=".85"/><ellipse cx="116" cy="74" rx="8" ry="9" fill="#ffb3c7" opacity=".85"/>
+<circle cx="72" cy="62" r="4.5" fill="var(--line)"/><circle cx="105" cy="60" r="4.5" fill="var(--line)"/>
+<path id="mouth" d="M70 80 Q88 92 104 78" fill="none" stroke="var(--line)" stroke-width="4.5" stroke-linecap="round"/>
+<g id="down" fill="none" stroke="var(--line)" stroke-width="5" stroke-linecap="round"><path d="M46 118 L42 168"/><path d="M122 118 L127 168"/></g>
+<g id="up"><path d="M38 128 Q56 146 77 138 M130 126 Q112 146 92 138" fill="none" stroke="var(--line)" stroke-width="5" stroke-linecap="round"/>
+<path id="heart" d="M74 138 C66 126 80 120 84 130 C88 120 102 126 94 138 L84 150 Z" fill="#ff9ebb" stroke="var(--line)" stroke-width="4" stroke-linejoin="round"/></g>
+<path id="tear" d="M112 70 q-6 10 0 14 q6 -4 0 -14" fill="#8fd3ff" style="opacity:0"/>
+</svg>
+<div class="bubble" id="say">سلام! من «فرمول‌یار»م 💗 بیا با هم فرمول‌های حقوق رو بازی‌بازی یاد بگیریم.</div>
+</div>
+
+<div class="card" id="box"></div>
+<div class="center"><button class="btn alt" id="tbtn" style="display:none" onclick="panel()">👩‍🏫 پنل هنرآموز</button></div>
+<div class="credit">🏫 هنرستان صدیقه طاهره مشکان<br>هنرآموز: زهرا نجدی</div>
+</div>
+
+<script>
+const fa=n=>Number(n).toLocaleString('fa-IR');
+const Q=[
+["آقای رضایی ۳ ساعت اضافه‌کاری کرده. مبلغش چطور حساب می‌شود؟",["(حقوق پایه ÷ ۲۲۰) × ۱۴۰٪ × ساعات اضافه‌کاری","(حقوق پایه ÷ ۳۰) × ۱۴۰٪ × ساعات","(حقوق پایه ÷ ۲۲۰) × ۳۵٪ × ساعات","حقوق پایه × ۱۴۰٪ × ۳۰"],"ساعتی است، پس ÷۲۲۰ و ضریب اضافه‌کاری ۱۴۰٪."],
+["خانم احمدی در شیفت شب ۱۰ ساعت کار کرده. شب‌کاری‌اش؟",["(حقوق پایه ÷ ۲۲۰) × ۳۵٪ × ساعات شب‌کاری","(حقوق پایه ÷ ۲۲۰) × ۴۰٪ × ساعات","(حقوق پایه ÷ ۳۰) × ۳۵٪ × ساعات","(حقوق پایه ÷ ۲۲۰) × ۱۴۰٪ × ساعات"],"شب‌کاری هم ساعتی است و ضریبش ۳۵٪."],
+["کارمندی در جمعه ۸ ساعت سر کار آمده. تعطیل‌کاری‌اش؟",["(حقوق پایه ÷ ۲۲۰) × ۴۰٪ × ساعات تعطیل‌کاری","(حقوق پایه ÷ ۲۲۰) × ۳۵٪ × ساعات","(حقوق پایه ÷ ۳۰) × ۴۰٪ × ساعات","(حقوق پایه ÷ ۲۲۰) × ۱۴۰٪ × ساعات"],"تعطیل‌کاری: ÷۲۲۰ و ضریب ۴۰٪."],
+["کارمندی ۵ روز ماموریت رفته. حق ماموریت روزانه؟",["(حقوق پایه قرارداد ÷ ۳۰) × تعداد روزهای ماموریت","(حقوق پایه قرارداد ÷ ۲۲۰) × تعداد روزها","(حقوق پایه قرارداد ÷ ۳۰) × ساعات ماموریت","حقوق پایه × ۵ × ۲۲۰"],"روزانه یعنی ÷۳۰ و ضرب در تعداد روز."],
+["ماموریت یک کارمند ۶ ساعت بوده. حق ماموریت ساعتی؟",["(حقوق پایه قرارداد ÷ ۲۲۰) × تعداد ساعات ماموریت","(حقوق پایه قرارداد ÷ ۳۰) × تعداد ساعات","(حقوق پایه قرارداد ÷ ۲۲۰) × ۱۴۰٪ × ساعات","(حقوق پایه قرارداد ÷ ۳۰) × تعداد روز"],"ساعتی یعنی ÷۲۲۰ و ضرب در ساعت."],
+["کارمندی در ماه ۲۸ روز کارکرد داشته و حقوق پایه قرارداد او معلوم است. حقوق پایه‌اش؟",["(حقوق پایه قرارداد ÷ ۳۰) × کارکرد موثر","(حقوق پایه قرارداد ÷ ۲۲۰) × کارکرد موثر","(حقوق پایه قرارداد × ۳۰) ÷ کارکرد موثر","حقوق پایه قرارداد × ۲۸٪"],"حقوق پایه روزانه حساب می‌شود: ÷۳۰ × کارکرد موثر."],
+["ماه ۳۱ روز است. کارمند ۲ روز غیبت و ۱ روز مرخصی بدون حقوق داشته. کارکرد موثر؟",["کارکرد موظف − (غیبت + مرخصی استعلاجی + مرخصی بدون حقوق)","کارکرد موظف + غیبت + مرخصی","کارکرد موظف × غیبت","غیبت − کارکرد موظف"],"غیبت و مرخصی‌های بدون حقوق از کارکرد موظف کم می‌شوند؛ یعنی ۳۱ − ۳ = ۲۸."],
+["حق اولاد این کارمند را برای ماه حساب کنیم. فرمول درست؟",["(حق اولاد قرارداد ÷ کارکرد موظف) × کارکرد موثر","(حق اولاد قرارداد ÷ ۲۲۰) × کارکرد موثر","(حق اولاد قرارداد × کارکرد موثر) ÷ ۳۰٪","حق اولاد قرارداد × ساعات"],"حق اولاد از خانواده‌ی نسبتی است: ÷موظف × موثر."],
+["حق اولاد در اطلاعات قرارداد برای کارمندی با ۲ فرزند چطور به دست می‌آید؟",["۳ × حداقل دستمزد اعلامی دولت × تعداد اولاد","۲ × حقوق پایه ÷ ۳۰","حداقل دستمزد ÷ ۳ × تعداد اولاد","۳۰ × تعداد اولاد"],"سه برابر حداقل دستمزد سال، ضرب در تعداد فرزند."],
+["نوبت‌کاری یک کارگر را برای ماه می‌خواهیم. کدام درست است؟",["حقوق پایه کارگر در ماه مورد نظر × نرخ نوبت کاری","(حقوق پایه ÷ ۲۲۰) × ساعات","(حقوق پایه ÷ ۳۰) × ۴۰٪","حق اولاد × نرخ نوبت"],"نوبت‌کاری ساده است: حقوق پایه کارگر × نرخ نوبت."],
+["کارمندی ۴ ساعت کسر کار داشته. کسری کار؟",["(حقوق پایه قرارداد ÷ ۲۲۰) × ساعات کسر کار","(حقوق پایه قرارداد ÷ ۳۰) × ساعات کسر کار","(حقوق پایه قرارداد ÷ ۲۲۰) × ۱۴۰٪ × ساعات","حقوق پایه قرارداد × ۴"],"کسر کار هم ساعتی است: ÷۲۲۰ × ساعات."],
+["حقوق و مزایای مشمول بیمه چطور محاسبه می‌شود؟",["جمع حقوق و مزایا − (حق اولاد + حق ماموریت)","جمع حقوق و مزایا + حق اولاد","حقوق پایه × ۷٪","جمع حقوق و مزایا ÷ ۳۰"],"حق اولاد و ماموریت مشمول بیمه نیستند، پس کم می‌شوند."]
+];
+Q.push(
+["حقوق پایه قرارداد ۹٬۰۰۰٬۰۰۰ ریال و کارکرد موثر ۲۰ روز است. حقوق پایه چند ریال می‌شود؟",6000000,"۹٬۰۰۰٬۰۰۰ ÷ ۳۰ = ۳۰۰٬۰۰۰ در روز، × ۲۰ روز.","n"],
+["حقوق پایه ۲۲٬۰۰۰٬۰۰۰ ریال و ۵ ساعت اضافه‌کاری. مبلغ اضافه‌کاری؟",700000,"۲۲٬۰۰۰٬۰۰۰ ÷ ۲۲۰ = ۱۰۰٬۰۰۰، × ۱٫۴ = ۱۴۰٬۰۰۰، × ۵ ساعت.","n"],
+["حقوق پایه ۶٬۶۰۰٬۰۰۰ ریال و ۱۰ ساعت شب‌کاری. مبلغ شب‌کاری؟",105000,"۶٬۶۰۰٬۰۰۰ ÷ ۲۲۰ = ۳۰٬۰۰۰، × ۰٫۳۵ = ۱۰٬۵۰۰، × ۱۰ ساعت.","n"],
+["حق اولاد قرارداد ۳٬۰۰۰٬۰۰۰ ریال، کارکرد موظف ۳۰ و کارکرد موثر ۲۴ روز. حق اولاد این ماه؟",2400000,"۳٬۰۰۰٬۰۰۰ ÷ ۳۰ = ۱۰۰٬۰۰۰، × ۲۴ روز.","n"],
+["حقوق پایه قرارداد ۴٬۴۰۰٬۰۰۰ ریال و ۳ ساعت کسر کار. مبلغ کسری کار؟",60000,"۴٬۴۰۰٬۰۰۰ ÷ ۲۲۰ = ۲۰٬۰۰۰، × ۳ ساعت.","n"]);
+const say=t=>document.getElementById('say').textContent=t;
+const mood=(k)=>{const m=document.getElementById('m'),mo=document.getElementById('mouth'),u=document.getElementById('up'),d=document.getElementById('down'),t=document.getElementById('tear');
+ document.getElementById('cheer').classList.remove('on');m.classList.remove('party','sit');u.classList.remove('on');void m.getBoundingClientRect();
+ d.style.opacity=1;t.style.opacity=0;
+ if(k==='ok'){mo.setAttribute('d','M64 76 Q88 106 110 74');d.style.opacity=0;u.classList.add('on');m.classList.add('party');burst()}
+ else if(k==='no'){sfx('no');mo.setAttribute('d','M72 92 Q88 80 104 92');m.classList.add('sit');t.style.opacity=1}
+ else mo.setAttribute('d','M70 80 Q88 92 104 78')};
+let AC,muted=false;
+function sfx(k){if(muted)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();const n=k==='ok'?[523,659,784,1047]:[330,262,196];n.forEach((f,j)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=k==='ok'?'triangle':'sine';o.frequency.value=f;const t=AC.currentTime+j*.12;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.3,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.25);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+.3)})}catch(e){}}
+function cheer(){const c=document.getElementById('cheer'),w=['آفرین! 👏','عالی بود! 🌟','دمت گرم! 💪','حرف نداشتی! 💖','درخشیدی! ✨','تو بلدی! 😍','دقیقاً همینه! ✅','نابغه‌ای! 🧠','چه خوب! 🎉','ایول! 🔥'];c.textContent=w[Math.floor(Math.random()*w.length)];c.classList.add('on');setTimeout(()=>c.classList.remove('on'),2200)}
+function burst(){cheer();sfx('ok');const e=['💖','✨','🎉','🌸','⭐','💗'];for(let k=0;k<18;k++){const s=document.createElement('span');s.textContent=e[k%6];s.style.cssText=`position:fixed;left:${8+Math.random()*84}vw;top:62vh;font-size:${18+Math.random()*20}px;pointer-events:none;z-index:9;transition:transform 1.5s ease-out,opacity 1.5s;opacity:1`;document.body.appendChild(s);requestAnimationFrame(()=>{s.style.transform=`translateY(${-150-Math.random()*260}px) rotate(${Math.random()*80-40}deg)`;s.style.opacity=0});setTimeout(()=>s.remove(),1600)}}
+function chk(){if(locked)return;const v=parseFloat(document.getElementById('ans').value.replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[,٬،\s]/g,''));if(isNaN(v))return;const q=Q[i];document.getElementById('ok').disabled=true;pick(document.createElement('i'),Math.abs(v-q[1])<1,q[2]+' جواب درست: '+fa(q[1]),document.createElement('div'))}
+let i,score,streak,best,right,locked;
+const box=document.getElementById('box');
+const shuffle=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+function hud(){document.getElementById('q').textContent=fa(Math.min(i+1,Q.length))+' از '+fa(Q.length);document.getElementById('sc').textContent='⭐ '+fa(score);document.getElementById('st').textContent='🔥 '+fa(streak);document.getElementById('pb').style.width=(i/Q.length*100)+'%'}
+function start(){box.innerHTML=`<h1>🍬 فرمول‌یار</h1><p class="center" style="font-weight:800;line-height:2">🏫 هنرستان صدیقه طاهره مشکان<br>هنرآموز: زهرا نجدی</p><p class="center" style="line-height:2">۱۲ سناریو برای انتخاب فرمول و ۵ مسئله‌ی عددی!<br>هر جواب درست ۱۰ امتیاز، و پشت‌سرهم درست زدن امتیاز بونوس دارد.</p>
+<div class="fam"><span style="background:var(--lav)">🗓 روزانه ÷۳۰</span><span style="background:var(--pink)">⏰ ساعتی ÷۲۲۰</span><span style="background:var(--mint)">⚖️ نسبتی ÷موظف × موثر</span></div>
+<div class="center"><button class="btn" onclick="go()">شروع بازی 🚀</button></div>`;i=0;score=0;streak=0;best=0;right=0;hud();mood();}
+function go(){i=0;score=0;streak=0;best=0;right=0;show()}
+function show(){locked=false;mood();const q=Q[i];hud();
+ if(q[3]==='n'){box.innerHTML=`<p class="sc">🧮 ${q[0]}</p><input class="num" id="ans" inputmode="numeric" placeholder="جواب را بنویس"><div id="fb"></div><div class="center"><button class="btn" id="ok" onclick="chk()">ثبت جواب ✔</button></div>`;say('ماشین‌حساب رو بردار! 🧮');return}
+ const ops=shuffle(q[1].map((t,k)=>({t,ok:k===0})));
+ box.innerHTML=`<div class="tip" id="tip">🗓 <b>روزانه:</b> ÷۳۰<br>⏰ <b>ساعتی:</b> ÷۲۲۰ × ضریب × ساعت<br>⚖️ <b>نسبتی:</b> (ثابت ÷ موظف) × موثر</div>
+<p class="sc">${q[0]}</p><div id="ops"></div><div id="fb"></div>
+<div class="row"><button class="btn alt" onclick="document.getElementById('tip').classList.toggle('on')">💡 راهنما</button></div>`;
+ const c=document.getElementById('ops');
+ ops.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.t;b.onclick=()=>pick(b,o.ok,q[2],c);c.appendChild(b)});
+ say(['خب، فکر کن! 🤔','این یکی رو بلدی!','بریم سراغ بعدی 💫','دقت کن، ÷۳۰ یا ÷۲۲۰؟'][i%4]);}
+function pick(b,ok,exp,c){if(locked)return;locked=true;
+ [...c.children].forEach(x=>x.disabled=true);
+ const lastOk=[...c.children].find(x=>x.textContent===Q[i][1][0])||document.createElement('i');
+ let fb='';
+ if(ok){b.classList.add('right');right++;streak++;best=Math.max(best,streak);const bonus=streak>=3?5:0;score+=10+bonus;mood('ok');
+  say(['آفرین! 🎉','عالی بود 💖','درست گفتی ✨','تو حرفه‌ای شدی!'][Math.floor(Math.random()*4)]+(bonus?' بونوس پشت‌سرهم: +۵':''));
+  fb=`<div class="exp">✅ ${exp}</div>`}
+ else{b.classList.add('wrong');lastOk.classList.add('right');streak=0;mood('no');say('اوه نه... 😢 نشستم! اما اشکالی نداره، با هم یاد می‌گیریم');fb=`<div class="exp">💡 ${exp}</div>`}
+ hud();
+ document.getElementById('fb').innerHTML=fb+`<div class="center"><button class="btn" onclick="next()">${i===Q.length-1?'دیدن نتیجه 🏆':'بعدی ←'}</button></div>`;}
+function next(){i++;if(i>=Q.length)end();else show()}
+function end(){hud();const p=right/Q.length;
+ const r=p>=.9?['🏆 استاد حقوق و دستمزد!','تو واقعاً حرفه‌ای شدی!']:p>=.6?['🌟 حسابدار ماهر','خیلی خوبه! یه دور دیگه بزن تا عالی بشی.']:['🌱 حسابدار نوپا','نگران نباش! دوباره بازی کن، هر بار بهتر می‌شی.'];
+ mood('ok');say(r[1]);
+ box.innerHTML=`<div class="center"><div class="big">${fa(right)} / ${fa(Q.length)}</div><h1>${r[0]}</h1><p>امتیاز: ⭐ ${fa(score)}<br>بهترین رگه‌ی درست: 🔥 ${fa(best)}</p>
+<p style="font-size:13.5px;line-height:2;background:var(--lav);border-radius:16px;padding:10px">برای ماندگاری در حافظه: فردا، ۳ روز بعد و هفته‌ی بعد دوباره بازی کن!</p>
+<button class="btn" onclick="go()">بازی دوباره 🔁</button></div>`;}
+const LS=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const SV=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
+const hs=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)};
+let myName=LS('fy_name')||'',DB=null,US=null,isT=false;
+(async()=>{try{US=await claude.use('user');DB=await claude.use('db');isT=!!(US&&DB&&await US.canEdit());document.getElementById('tbtn').style.display=isT?'inline-block':'none'}catch(e){}})();
+function start(){i=0;score=0;streak=0;best=0;right=0;hud();mood();
+ box.innerHTML=`<h1>🍬 فرمول‌یار</h1><p class='center' style='font-weight:800;line-height:2'>🏫 هنرستان صدیقه طاهره مشکان<br>هنرآموز: زهرا نجدی</p><p class='center' style='line-height:2'>۱۲ سناریو برای انتخاب فرمول و ۵ مسئله‌ی عددی!<br>هر جواب درست ۱۰ امتیاز، و سه تای پشت‌سرهم پاداش دارد.</p><div class='fam'><span style='background:var(--lav)'>🗓 روزانه ÷۳۰</span><span style='background:var(--pink)'>⏰ ساعتی ÷۲۲۰</span><span style='background:var(--mint)'>⚖️ نسبتی ÷موظف × موثر</span></div><input class='num' id='nm' maxlength='40' placeholder='اسم و فامیل خودت را بنویس ✏️'><div class='center'><button class='btn' onclick='go()'>شروع بازی 🚀</button></div><div id='hist'></div>`;
+ document.getElementById('nm').value=myName;showHist()}
+function go(){const el=document.getElementById('nm');if(el){const v=el.value.trim().slice(0,40);if(!v){el.focus();say('اول اسمت رو بنویس 😊');return}myName=v;SV('fy_name',v)}i=0;score=0;streak=0;best=0;right=0;show()}
+function showHist(){const el=document.getElementById('hist');if(!el)return;const a=(LS('fy_hist')||[]).filter(x=>x.n===myName).slice(-10);if(!a.length){el.innerHTML='';return}
+ const mx=Math.max(...a.map(x=>x.s),100),l=a[a.length-1].s,p=a.length>1?a[a.length-2].s:null;
+ const tr=p===null?'اولین بازی‌ات بود، آفرین!':l>p?`🎉 نسبت به بار قبل ${fa(l-p)} امتیاز بیشتر گرفتی!`:l<p?'این بار کمی کمتر شد؛ دوباره امتحان کن 💪':'مثل دفعه‌ی قبل بود، یه بار دیگه برای رکورد!';
+ el.innerHTML=`<div class='exp' style='margin-top:12px'><b>📊 روند پیشرفت تو</b> (${fa(a.length)} بار بازی)<div class='spark'>${a.map(x=>`<i style='height:${Math.max(6,x.s/mx*60)}px'><b>${fa(x.s)}</b></i>`).join('')}</div>${tr}</div>`}
+function end(){hud();const tot=Q.length,p=right/tot;
+ const r=p>=.9?['🏆 استاد حقوق و دستمزد!','تو واقعاً حرفه‌ای شدی!']:p>=.6?['🌟 حسابدار ماهر','خیلی خوبه! یه دور دیگه بزن تا عالی بشی.']:['🌱 حسابدار نوپا','نگران نباش! دوباره بازی کن، هر بار بهتر می‌شی.'];
+ mood('ok');say(r[1]);
+ const rec={id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),n:myName||'بی‌نام',s:score,c:right,t:tot,b:best,ts:Date.now()};
+ const h=LS('fy_hist')||[];h.push(rec);SV('fy_hist',h.slice(-60));
+ box.innerHTML=`<div class='center'><div class='big'>${fa(right)} / ${fa(tot)}</div><h1>${r[0]}</h1><p>${esc(rec.n)} عزیز<br>امتیاز: ⭐ ${fa(score)}<br>بهترین رگه‌ی درست: 🔥 ${fa(best)}</p></div><div class='exp' id='sv'>⏳ در حال ثبت نتیجه…</div><div id='hist'></div><div class='center'><p style='font-size:13.5px;line-height:2'>برای ماندگاری در حافظه: فردا، ۳ روز بعد و هفته‌ی بعد دوباره بازی کن!</p><button class='btn' onclick='start()'>بازی دوباره 🔁</button></div>`;
+ showHist();save(rec,h)}
+async function save(rec,h){const sv=document.getElementById('sv');
+ try{if(!DB||!US)throw 0;const uid=await US.id();const ref=DB.doc('results/'+uid);let old=[];try{const s=await ref.get();if(s.exists)old=s.data().a||[]}catch(e){}
+  const m={};[...old,...h].forEach(x=>m[x.id]=x);await ref.set({a:Object.values(m).sort((x,y)=>x.ts-y.ts).slice(-100)});
+  sv.textContent='✅ نتیجه‌ات برای هنرآموز ثبت شد.'}
+ catch(e){const code=['FY',rec.n.replace(/\|/g,' '),rec.s,rec.c,rec.t,rec.b,rec.ts].join('|');
+  sv.innerHTML='📨 ثبت خودکار ممکن نشد. این کد را کپی کن و برای هنرآموز بفرست:<textarea class=\'imp\' readonly id=\'cd\'></textarea>';document.getElementById('cd').value=code}}
+async function panel(){if(!DB)return;box.innerHTML='<p class=\'center\'>⏳ در حال بارگیری…</p>';let rows=[];
+ try{const s=await Promise.race([DB.collection('results').get(),new Promise((_,j)=>setTimeout(j,10000))]);s.docs.forEach(d=>rows.push(...(d.data().a||[])))}catch(e){}
+ try{const s=await DB.collection('imports').get();s.docs.forEach(d=>rows.push(d.data()))}catch(e){}
+ drawPanel(rows)}
+function drawPanel(rows){const u={};rows.forEach(r=>u[r.id]=r);rows=Object.values(u);const mp={};rows.forEach(r=>{(mp[r.n]=mp[r.n]||[]).push(r)});
+ const names=Object.keys(mp).sort((a,b)=>a.localeCompare(b,'fa'));
+ let h=`<h1>👩‍🏫 پنل هنرآموز</h1><p class='center'>${fa(names.length)} دانش‌آموز · ${fa(rows.length)} بار بازی</p>`;
+ names.forEach(n=>{const a=mp[n].sort((x,y)=>x.ts-y.ts),sc=a.map(x=>x.s),bs=Math.max(...sc),av=Math.round(sc.reduce((x,y)=>x+y,0)/sc.length),mx=Math.max(...sc,100);
+  const tr=sc.length<2?'—':sc[sc.length-1]>sc[0]?'📈 پیشرفت':sc[sc.length-1]<sc[0]?'📉 کاهش':'➖ ثابت';
+  h+=`<details class='st'><summary>${esc(n)} · ${fa(a.length)} بار · بهترین ${fa(bs)} · میانگین ${fa(av)} · ${tr}</summary><div class='spark'>${sc.slice(-12).map(v=>`<i style='height:${Math.max(6,v/mx*60)}px'><b>${fa(v)}</b></i>`).join('')}</div>${a.slice().reverse().map(x=>`<div>${new Date(x.ts).toLocaleDateString('fa-IR')} ${new Date(x.ts).toLocaleTimeString('fa-IR',{hour:'2-digit',minute:'2-digit'})} — ⭐ ${fa(x.s)} (${fa(x.c)}/${fa(x.t)} درست)</div>`).join('')}</details>`});
+ if(!names.length)h+='<p class=\'center\'>هنوز نتیجه‌ای ثبت نشده.</p>';
+ h+=`<div class='exp'>📥 افزودن نتیجه‌ی دانش‌آموزانی که کد فرستاده‌اند (هر کد در یک خط):<textarea class='imp' id='imp'></textarea><div class='center'><button class='btn alt' onclick='imp()'>افزودن</button></div></div><div class='center'><button class='btn' onclick='start()'>← بازگشت</button></div>`;
+ box.innerHTML=h}
+async function imp(){let k=0;for(const L of document.getElementById('imp').value.split('\n')){const p=L.trim().split('|');if(p[0]!=='FY'||p.length<7)continue;const r={id:'i'+p[6]+hs(p[1]),n:p[1],s:+p[2],c:+p[3],t:+p[4],b:+p[5],ts:+p[6]};if([r.s,r.c,r.t,r.ts].some(isNaN))continue;try{await DB.doc('imports/'+r.id).set(r);k++}catch(e){}}
+ panel()}
+start();
+</script>
+</body>
+</html>
